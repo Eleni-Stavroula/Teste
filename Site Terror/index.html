@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Quiz para fãs de terror</title>
+        <meta name="description" content="Um quiz interativo para testar seus conhecimentos!"> 
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1> Quiz interativo para fãs de terror</h1>
+            <p>Teste seus conhecimentos no universo do terror e veja qual pontuação consegue fazer!</p>
+        </header>
+        <main>
+            <section>
+                <h2> Sobre esse Quiz</h2>
+                <p> Este Quiz serve para testar seus conhecimentos eno universo do terror, com filmes, séries 
+                    personagens e mais.
+                </p>
+                <p> Você encontrara diferente tipos de perguntas, incluindo multipla escolha, texto e perguntas.
+                    Desafie-se! Hahahaha
+                </p>
+            </section>
+            <!--Pergunta 1 Multipla Escolha-->
+            <section>
+                <h2>Pergunta 1: Qual vilão do universo de terror/horror tem mais filmes?</h2>
+                <form>
+                    <input type="radio" value="Michael Myers" id="p1a" name="pergunta1"
+                    <label for="p1a">Michael Myers</label><br>
+                    <input type="radio" value="Jason Voorhees" id="p1b" name="pergunta1"
+                    <label for="p1b">Jason Voorhees</label><br>
+                    <input type="radio" value="Freddy Krueger" id="p1c" name="pergunta1"
+                    <label for="p1c">Freddy Krueger</label><br>
+                    <input type="radio" value="Drácula" id="p1d" name="pergunta1"
+                    <label for="p1d">Drácula</label><br>
+                </form>
+            </section>
+            <!--Pergunta 2: texto-->
+            <section>
+                <h2>Pergunta 2: Qual filme de terror/horror, o vilão usa um acessório/equipamento de esporte para cobrir o rosto, e qual é esse acessório?</h2>
+                <form>
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta aqui...">
+                </form>
+            </section>
+            <!--Pergunta 3: Senha-->
+            <section>
+                <h2>Pergunta3: Escreva um exemplo de senha forte</h2>
+                <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite sua senha...">
+                </form>
+            </section>
+            <!--Pergunta 4: Data-->
+            <section>
+                <h2>Pergunta 4: Em que ano foi lançado o primeiro filme sobre Zumbi?</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+            <!--Pergunta 5: Seleção Múltipla-->
+            <section>
+                <form>
+                    <h2>Quais desses personagens é considerado uma fêmea?</h2>
+                    <input type="checkbox" id="pa5" name="pergunta5" value="Frankenstein"> 
+                    <label for="pa5">Frankenstein</label><br>
+                    <input type="checkbox" id="pb5" name="pergunta5" value="Drácula"> 
+                    <label for="pb5">Drácula</label><br>
+                    <input type="checkbox" id="pc5" name="pergunta5" value="JigSaw"> 
+                    <label for="pc5">JigSaw</label><br>
+                    <input type="checkbox" id="pd5" name="pergunta5" value="IT A coisa"> 
+                    <label for="pd5">IT A coisa</label><br>
+                    <input type="checkbox" id="pe5" name="pergunta5" value="Mama"> 
+                    <label for="pe5">Mama</label><br>
+                </form>
+            </section>
+            <!--Pergunta 6:upload de arquivo -->
+            <section>
+                <h2>Pergunta6: Você já faz algum cosplay de terror? Se sim, envie pra gente para compartilhar um momento de terror!!!</h2>
+                <form>
+                    <input type="file" id="p6" name="pergunta6" >
+                </form>
+            </section>
+            <!--Pergunta 7: Menu suspenso-->
+            <section>
+                <h2> Pergunta 7: Selecione o nome do boneco usado pelo JigSaw em jogos mortais: </h2>
+                <form>
+                    <select name="pergunta7" id="pergunta7">
+                        <option value="Tommy">Tommy</option>
+                        <option value="Chucky">Chucky</option>
+                        <option value="Billy">Billy</option>
+                        <option value="Joseph">Joseph</option>
+                        <option value="Nenhuma das respostas">Nenhuma das respostas</option>
+                    </select>
+                </form>
+            </section>
+            <!--Pergunta 8: Imagem-->
+            <section>
+                <h2>Pergunta 8: Em qual filme a persogem abaixo aparece pela 1ª vez e qual o nome dela?</h2>
+               <img src="freira1.jpeg" alt="A Freira"><br>
+               <input type="text" id="p8" name="Pergunta8" placeholder="Digite sua resposta"><br>
+            </section>
+            <!--Tabela de Pontuação-->
+            <section>
+                <h2>Tabela de Pontuação</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Pontuação</th>
+                            <th>Avaliação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>0-2</td>
+                        <td>Não desista, na próxima pode ser que você esteja melhor!</td>
+
+                    </tr>
+                     <tr>
+                        <td>3-4</td>
+                        <td>Hmm, você ainda precisa melhorar em!</td>
+                        
+                    </tr>
+                     <tr>
+                        <td>5-7</td>
+                        <td>Bom, seu conhecimento não esta tão ruim em!</td>
+                        
+                    </tr>
+                     <tr>
+                        <td>8</td>
+                        <td>Parabéns, voce mostrou que realmente é fera nesse universo!</td>
+                        
+                    </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                           <td colspan="2"><center><b>Boa sorte na próxima!</center></b</td> 
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--Lista de Respostas-->
+            <section>
+                <h2>Verifique suas respostas</h2>
+                <details>
+                    <summary>Clique aqui para ver as respostas do Quiz</summary>
+                    <ol>
+                        <li>Michael Myers</li>
+                        <li>Jason Voorhees</li>
+                        <li>Zumbiskjhgfds</li>
+                        <li>29/07/1932</li>
+                        <li>IT a coisa e Mama</li>
+                        <li>Billy</li>
+                        <li>A freira, Valak, Invocação do mal 2</li>
+                    </ol>
+                </details>
+            </section>
+            <!--Formulário de Feedback-->
+            <section>
+                <h2>Nos de seu Feedback!</h2>
+                <form>
+                    <fieldset>
+                        <legend>Informações de contato</legend>
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" name="name"><br>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email"><br>
+                        <label for="Comentarios">Comentário:</label><br>
+                        <textarea id="Comentarios" name="Comentarios" rows="4" cols="50" placeholder="Digite seu comentário aqui..."></textarea><br>
+                        <button onclick="alert('Feedback enviado')">Enviar Feedback!</button>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy;Quizz de terror. Todos direitos reservados.</p>
+        </footer>
+    </body>
+</html>
